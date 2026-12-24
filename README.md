@@ -6,7 +6,13 @@ The package includes a cosine block transform, overlapping FIR filter banks, and
 
 ## Install
 
-Requires Python 3.9+, NumPy, and SciPy.
+Install [version 0.1.0](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.0) with Python 3.9 or newer. Pip installs NumPy and SciPy automatically.
+
+```bash
+python -m pip install https://github.com/JiayuEllieSu/mbandwt/releases/download/v0.1.0/mbandwt-0.1.0-py3-none-any.whl
+```
+
+For development, run this from the cloned repository instead.
 
 ```bash
 python -m pip install -e .
