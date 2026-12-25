@@ -95,6 +95,12 @@ The paper *From Fourier Analysis to M-Band Wavelets: Multiresolution and Perfect
 - [Figure and numerical experiment code](docs/paper/generate_figures.py)
 - [Project page](https://jiayuelliesu.github.io/projects/mbandwt/)
 
+## Citation
+
+Su, Jiayu Ellie (2026). *[mbandwt: M-Band Discrete Wavelet Transforms and Perfect-Reconstruction Filter Banks in Python](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.0)* (version 0.1.0). GitHub.
+
+Use GitHub’s **Cite this repository** menu for BibTeX or APA, or download [CITATION.cff](https://github.com/JiayuEllieSu/mbandwt/raw/main/CITATION.cff).
+
 ## Tests
 
 ```bash
