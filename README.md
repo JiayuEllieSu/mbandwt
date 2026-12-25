@@ -6,10 +6,10 @@ The package includes a cosine block transform, overlapping FIR filter banks, and
 
 ## Install
 
-Install [version 0.1.0](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.0) with Python 3.9 or newer. Pip installs NumPy and SciPy automatically.
+Install [version 0.1.1](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.1) with Python 3.9 or newer. Pip installs NumPy and SciPy automatically.
 
 ```bash
-python -m pip install https://github.com/JiayuEllieSu/mbandwt/releases/download/v0.1.0/mbandwt-0.1.0-py3-none-any.whl
+python -m pip install https://github.com/JiayuEllieSu/mbandwt/releases/download/v0.1.1/mbandwt-0.1.1-py3-none-any.whl
 ```
 
 For development, run this from the cloned repository instead.
@@ -97,7 +97,7 @@ The paper *From Fourier Analysis to M-Band Wavelets: Multiresolution and Perfect
 
 ## Citation
 
-Su, Jiayu Ellie (2026). *[mbandwt: M-Band Discrete Wavelet Transforms and Perfect-Reconstruction Filter Banks in Python](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.0)* (version 0.1.0). GitHub.
+Su, Jiayu Ellie (2026). *[mbandwt: M-Band Discrete Wavelet Transforms and Perfect-Reconstruction Filter Banks in Python](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.1)* (version 0.1.1). GitHub.
 
 Use GitHub’s **Cite this repository** menu for BibTeX or APA, or download [CITATION.cff](https://github.com/JiayuEllieSu/mbandwt/raw/main/CITATION.cff).
 

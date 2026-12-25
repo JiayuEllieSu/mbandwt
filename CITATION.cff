@@ -6,9 +6,8 @@ authors:
   - family-names: Su
     given-names: Jiayu Ellie
     orcid: "https://orcid.org/0009-0006-8767-069X"
-version: "0.1.0"
+version: "0.1.1"
 date-released: 2026-12-24
-commit: "392547fa2171cf5c69947a074739178f6559e107"
 repository-code: "https://github.com/JiayuEllieSu/mbandwt"
 url: "https://jiayuelliesu.github.io/projects/mbandwt/"
 license: MIT
