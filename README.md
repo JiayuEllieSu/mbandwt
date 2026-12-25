@@ -88,6 +88,13 @@ Finite-extension boundary modes can produce more coefficients than the input len
 
 For the filtering phase, gain/delay compensation, and polyphase conventions, see [`docs/conventions.md`](docs/conventions.md).
 
+## Next steps
+
+- 2D image transforms
+- Audio compression
+- Adaptive wavelet packets
+- GPU acceleration
+
 ## Mathematical exposition
 
 The paper *From Fourier Analysis to M-Band Wavelets: Multiresolution and Perfect-Reconstruction Filter Banks* covers the mathematics behind the implementation: multiresolution analysis, vanishing moments, polyphase matrices, filter design, and perfect reconstruction.
