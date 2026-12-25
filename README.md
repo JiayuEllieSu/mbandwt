@@ -1,5 +1,7 @@
 # mbandwt
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25617503.svg)](https://doi.org/10.5281/zenodo.25617503)
+
 Python code for **M-band signal transforms**, FIR filter banks, and reconstruction, with an arbitrary number of channels `M >= 2`.
 
 The package includes a cosine block transform, overlapping FIR filter banks, and multilevel decomposition.
@@ -97,7 +99,7 @@ The paper *From Fourier Analysis to M-Band Wavelets: Multiresolution and Perfect
 
 ## Citation
 
-Su, Jiayu Ellie (2026). *[mbandwt: M-Band Discrete Wavelet Transforms and Perfect-Reconstruction Filter Banks in Python](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.1)* (version 0.1.1). GitHub.
+Su, Jiayu Ellie (2026). *[mbandwt: M-Band Discrete Wavelet Transforms and Perfect-Reconstruction Filter Banks in Python](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.1)* (version 0.1.1). Zenodo. [10.5281/zenodo.25617503](https://doi.org/10.5281/zenodo.25617503)
 
 Use GitHub’s **Cite this repository** menu for BibTeX or APA, or download [CITATION.cff](https://github.com/JiayuEllieSu/mbandwt/raw/main/CITATION.cff).
 
