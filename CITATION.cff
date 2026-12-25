@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use mbandwt in your research, please cite the version you used."
+type: software
+title: "mbandwt: M-Band Discrete Wavelet Transforms and Perfect-Reconstruction Filter Banks in Python"
+authors:
+  - family-names: Su
+    given-names: Jiayu Ellie
+    orcid: "https://orcid.org/0009-0006-8767-069X"
+version: "0.1.0"
+date-released: 2026-12-24
+commit: "392547fa2171cf5c69947a074739178f6559e107"
+repository-code: "https://github.com/JiayuEllieSu/mbandwt"
+url: "https://jiayuelliesu.github.io/projects/mbandwt/"
+license: MIT
+abstract: >-
+  mbandwt is a Python package for decomposing and reconstructing
+  one-dimensional signals with M-channel filter banks. It includes
+  multilevel transforms, lapped filters, and numerical checks for
+  perfect reconstruction using polyphase matrices.
+keywords:
+  - wavelets
+  - M-band filter banks
+  - multirate signal processing
+  - perfect reconstruction
