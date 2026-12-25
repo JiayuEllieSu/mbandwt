@@ -7,7 +7,8 @@ authors:
     given-names: Jiayu Ellie
     orcid: "https://orcid.org/0009-0006-8767-069X"
 version: "0.1.1"
-date-released: 2026-12-24
+date-released: 2026-12-25
+doi: "10.5281/zenodo.25617503"
 repository-code: "https://github.com/JiayuEllieSu/mbandwt"
 url: "https://jiayuelliesu.github.io/projects/mbandwt/"
 license: MIT
