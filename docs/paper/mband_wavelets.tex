@@ -33,7 +33,7 @@
 
 \title{From Fourier Analysis to $M$-Band Wavelets:\\
 Multiresolution and Perfect-Reconstruction Filter Banks}
-\author{Jiayu Ellie Su\thanks{Source code for the \texttt{mbandwt} project: \url{https://github.com/JiayuEllieSu/mbandwt}.}}
+\author{Jiayu Ellie Su\thanks{Source code for the \texttt{mbandwt} project: \url{https://github.com/superposedly/mbandwt}.}}
 \date{October 2026}
 
 \begin{document}
@@ -343,7 +343,7 @@ For this bank, $\sum_n h_0[n]\approx\sqrt3$ and $\sum_n h_1[n]\approx\sum_n h_2[
 
 \section{The \texorpdfstring{\texttt{mbandwt}}{mbandwt} implementation}
 \subsection{From a block transform to an overlapping FIR bank}
-I wrote the Python package \code{mbandwt} to experiment with transforms that have an arbitrary number of channels $M\ge2$ \cite{su2026}. The source is available at \url{https://github.com/JiayuEllieSu/mbandwt}. Version 0.1.0 contains two distinct approaches: a nonoverlapping block transform and an FIR filter-bank implementation.
+I wrote the Python package \code{mbandwt} to experiment with transforms that have an arbitrary number of channels $M\ge2$ \cite{su2026}. The source is available at \url{https://github.com/superposedly/mbandwt}. Version 0.1.0 contains two distinct approaches: a nonoverlapping block transform and an FIR filter-bank implementation.
 
 The functions \code{decompose} and \code{reconstruct} in \code{block\_transform.py} divide a one-dimensional vector into consecutive length-$M$ blocks and apply an orthonormal DCT-II matrix $C$. Its entries are
 \begin{equation}
@@ -495,6 +495,6 @@ The algebraic language is especially revealing. Filter shifts lead to orthogonal
 \bibitem{princen1986} J. P. Princen and A. B. Bradley, ``Analysis/Synthesis Filter Bank Design Based on Time Domain Aliasing Cancellation,'' \emph{IEEE Transactions on Acoustics, Speech, and Signal Processing}, vol. 34, no. 5, pp. 1153--1161, 1986. \href{https://doi.org/10.1109/TASSP.1986.1164954}{doi:10.1109/TASSP.1986.1164954}.
 \bibitem{lee2019} G. R. Lee, R. Gommers, F. Wasilewski, K. Wohlfahrt, and A. O'Leary, ``PyWavelets: A Python Package for Wavelet Analysis,'' \emph{Journal of Open Source Software}, vol. 4, no. 36, p. 1237, 2019. \href{https://doi.org/10.21105/joss.01237}{doi:10.21105/joss.01237}.
 \bibitem{lambers2006} J. Lambers, \emph{PE281 Lecture 10: Wavelet Analysis}, lecture notes, May 9, 2006.
-\bibitem{su2026} J. E. Su, \emph{mbandwt: $M$-Band Transform Experiments}, Python source repository, version 0.1.0, accessed October 29, 2026. \href{https://github.com/JiayuEllieSu/mbandwt}{github.com/JiayuEllieSu/mbandwt}.
+\bibitem{su2026} J. E. Su, \emph{mbandwt: $M$-Band Transform Experiments}, Python source repository, version 0.1.0, accessed October 29, 2026. \href{https://github.com/superposedly/mbandwt}{github.com/superposedly/mbandwt}.
 \end{thebibliography}\endgroup
 \end{document}

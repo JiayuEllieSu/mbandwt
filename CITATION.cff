@@ -9,8 +9,8 @@ authors:
 version: "0.1.1"
 date-released: 2026-12-25
 doi: "10.5281/zenodo.25617503"
-repository-code: "https://github.com/JiayuEllieSu/mbandwt"
-url: "https://jiayuelliesu.github.io/projects/mbandwt/"
+repository-code: "https://github.com/superposedly/mbandwt"
+url: "https://superposedly.github.io/projects/mbandwt/"
 license: MIT
 abstract: >-
   mbandwt is a Python package for decomposing and reconstructing

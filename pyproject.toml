@@ -36,9 +36,9 @@ test = ["pytest>=7", "PyWavelets>=1.4"]
 plot = ["matplotlib>=3.5"]
 
 [project.urls]
-Homepage = "https://github.com/JiayuEllieSu/mbandwt"
-Source = "https://github.com/JiayuEllieSu/mbandwt"
-Issues = "https://github.com/JiayuEllieSu/mbandwt/issues"
+Homepage = "https://github.com/superposedly/mbandwt"
+Source = "https://github.com/superposedly/mbandwt"
+Issues = "https://github.com/superposedly/mbandwt/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -8,10 +8,10 @@ The package includes a cosine block transform, overlapping FIR filter banks, and
 
 ## Install
 
-Install [version 0.1.1](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.1) with Python 3.9 or newer. Pip installs NumPy and SciPy automatically.
+Install [version 0.1.1](https://github.com/superposedly/mbandwt/releases/tag/v0.1.1) with Python 3.9 or newer. Pip installs NumPy and SciPy automatically.
 
 ```bash
-python -m pip install https://github.com/JiayuEllieSu/mbandwt/releases/download/v0.1.1/mbandwt-0.1.1-py3-none-any.whl
+python -m pip install https://github.com/superposedly/mbandwt/releases/download/v0.1.1/mbandwt-0.1.1-py3-none-any.whl
 ```
 
 For development, run this from the cloned repository instead.
@@ -102,13 +102,13 @@ The paper *From Fourier Analysis to M-Band Wavelets: Multiresolution and Perfect
 - [Read the exposition (PDF)](docs/paper/mband_wavelets.pdf)
 - [LaTeX source](docs/paper/mband_wavelets.tex)
 - [Figure and numerical experiment code](docs/paper/generate_figures.py)
-- [Project page](https://jiayuelliesu.github.io/projects/mbandwt/)
+- [Project page](https://superposedly.github.io/projects/mbandwt/)
 
 ## Citation
 
-Su, Jiayu Ellie (2026). *[mbandwt: M-Band Discrete Wavelet Transforms and Perfect-Reconstruction Filter Banks in Python](https://github.com/JiayuEllieSu/mbandwt/releases/tag/v0.1.1)* (version 0.1.1). Zenodo. [10.5281/zenodo.25617503](https://doi.org/10.5281/zenodo.25617503)
+Su, Jiayu Ellie (2026). *[mbandwt: M-Band Discrete Wavelet Transforms and Perfect-Reconstruction Filter Banks in Python](https://github.com/superposedly/mbandwt/releases/tag/v0.1.1)* (version 0.1.1). Zenodo. [10.5281/zenodo.25617503](https://doi.org/10.5281/zenodo.25617503)
 
-Use GitHub’s **Cite this repository** menu for BibTeX or APA, or download [CITATION.cff](https://github.com/JiayuEllieSu/mbandwt/raw/main/CITATION.cff).
+Use GitHub’s **Cite this repository** menu for BibTeX or APA, or download [CITATION.cff](https://github.com/superposedly/mbandwt/raw/main/CITATION.cff).
 
 ## Tests
 
